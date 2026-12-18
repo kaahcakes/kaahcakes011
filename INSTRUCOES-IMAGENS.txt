@@ -1,0 +1,25 @@
+KAAH CAKES - ARQUIVOS HTML CORRIGIDOS
+
+1) Coloque index.html, natal.html, style.css, natal.css e carrinho.js na mesma pasta.
+2) Para as imagens da página principal:
+   - mantenha a pasta "Kaah Cakes _ Confeitaria Artesanal_files" na mesma pasta do index.html;
+   - ela deve conter as fotos da página principal com os nomes originais que já estavam no seu projeto.
+   - os caminhos foram padronizados para usar exatamente "Kaah Cakes _ Confeitaria Artesanal_files" (K maiúsculo).
+3) Para as imagens de Natal:
+   - crie a pasta "imagens" e dentro dela a pasta "natal";
+   - coloque/renomeie as 9 fotos natalinas com estes nomes exatos:
+     torta-banoff.jpeg
+     torta-limao-brigadeiro.jpeg
+     torta-bombom-morango.jpeg
+     bolo-16cm.jpeg
+     bolo-20cm.jpeg
+     bolo-estilo-torta-20cm.jpeg
+     chocotone-trufado.jpeg
+     pudim.jpeg
+     combo-natalino.jpeg
+4) O arquivo style.css já referencia "imagens/banner.jpg" para o fundo do banner principal.
+   Se você tiver essa foto, coloque-a dentro da pasta "imagens" com o nome banner.jpg.
+5) Publique/envie a pasta inteira do projeto. Não publique apenas os arquivos HTML:
+   as pastas de imagens também precisam ir junto.
+6) O HTML continua chamando "carrinho.js". Renomeie carrinho(3).js para carrinho.js,
+   style(3).css para style.css e natal(3).css para natal.css antes de publicar.
